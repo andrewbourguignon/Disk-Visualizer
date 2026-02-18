@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.build-scratch/
+.swiftpm/
+
+# Local caches for sandboxed builds
+.cache/
+.home/
+
+# Packaged app output
+build/
+
+# Xcode user data
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
